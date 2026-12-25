@@ -1,0 +1,16 @@
+{
+  "name": "company-brain",
+  "owner": {
+    "name": "Your company"
+  },
+  "metadata": {
+    "description": "The company brain of Your company."
+  },
+  "plugins": [
+    {
+      "name": "company-brain",
+      "source": "./plugins/company-brain",
+      "description": "Who we are, what we sell, what we may promise, the rules we follow and how we sound."
+    }
+  ]
+}
